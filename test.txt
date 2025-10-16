@@ -1,0 +1,4 @@
+Mai:20;
+Mako:30;
+MaLO:29;
+SamHas:80;
